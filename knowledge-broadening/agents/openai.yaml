@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识拓宽导师"
+  short_description: "跨学科诊断、个性化十二周学习路线、每日图文课和可移植学习档案"
+  default_prompt: "使用 $knowledge-broadening 启动知识拓宽计划、诊断并规划每日课程。"
