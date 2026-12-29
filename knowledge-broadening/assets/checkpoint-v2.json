@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "learner_id": null,
+  "preferences": {
+    "language": null,
+    "daily_minutes": 20,
+    "formats": [],
+    "exploration_target": 0.6,
+    "familiar_domains": [],
+    "interested_domains": []
+  },
+  "consent": {
+    "persistence": "session_only",
+    "recorded_at": null
+  },
+  "domains": [],
+  "plan": {
+    "cycle": 1,
+    "week": 1,
+    "themes": [],
+    "review_day": null,
+    "requested_schedule": null
+  },
+  "lessons": [],
+  "events": [],
+  "review_queue": [],
+  "summaries": [],
+  "assessment": {
+    "assessment_id": null,
+    "bank_id": "kb36-zh-v2.0",
+    "items": [],
+    "extensions": []
+  }
+}
